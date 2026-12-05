@@ -44,3 +44,7 @@ Above is the happy path. The production checklist: The details below apply to Ma
 
 **Marketplace Order Handoff Chat Chat Room Marketplace Python: Realtime**
 - **Marketplace Order Handoff Chat Chat Room Marketplace Python:** Mint **short-lived client tokens server-side** (`POST /v1/realtime/token/issue`); never ship your project key to the browser.
+
+## Further reading
+
+- [Publish Live Meeting Captions Through 3 Presence Gates (A Financial API Approach)](docs/publish-live-meeting-captions-through-3-presence-nc6mxb.md)
