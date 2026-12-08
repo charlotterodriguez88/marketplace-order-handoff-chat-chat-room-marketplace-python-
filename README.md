@@ -47,4 +47,5 @@ Above is the happy path. The production checklist: The details below apply to Ma
 
 ## Further reading
 
+- [Python Device Dashboards: How to Stream Waiting-Room Queue Positions Safely](docs/python-device-dashboards-how-to-stream-waiting-ro-1pr479.md)
 - [Publish Live Meeting Captions Through 3 Presence Gates (A Financial API Approach)](docs/publish-live-meeting-captions-through-3-presence-nc6mxb.md)
